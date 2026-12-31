@@ -7,7 +7,3 @@
 - **Our open source** lives in [arvoreeducacao-oss](https://github.com/arvoreeducacao-oss): AI agents, developer tools and apps you can run on your own server.
 - **Want to integrate with Árvore?** Start with the [partner API examples](https://github.com/arvoreeducacao/partner-api-examples).
 - **About us**: [arvore.com.br](https://arvore.com.br)
-
-<p align="center">
-  <img src="assets/footer.svg" width="100%" alt="">
-</p>
