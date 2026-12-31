@@ -5,5 +5,5 @@
 Árvore is a Brazilian edtech. Schools use our platform so kids read more, read better and actually enjoy it.
 
 - **Our open source** lives in [arvoreeducacao-oss](https://github.com/arvoreeducacao-oss): AI agents, developer tools and apps you can run on your own server.
-- **Want to integrate with Árvore?** Start with the [partner API examples](https://github.com/arvoreeducacao/partner-api-examples).
+- **Want to integrate with Árvore?** Start with the [partner API examples](https://github.com/arvoreeducacao-oss/partner-api-examples).
 - **About us**: [arvore.com.br](https://arvore.com.br)
